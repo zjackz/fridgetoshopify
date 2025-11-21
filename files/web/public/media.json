@@ -1,0 +1,64 @@
+{
+  "hero": {
+    "background": "/media/KB-4L-p.jpg",
+    "video": "/media/hero-loop.mp4",
+    "poster": "/media/KB-4L-p.jpg"
+  },
+  "productVariants": {
+    "ritual4L": "/media/KB-4L-w.jpg",
+    "pro6L": "/media/MFA-5L-S-w.jpg",
+    "master10L": "/media/KB-10L-w.jpg"
+  },
+  "diyShowcase": "/media/MFA-5L-S-p.jpg",
+  "socialProofCard": "/media/KB-10L-b.jpg",
+  "socialProofCards": [
+    "/media/socialproof-1.jpg",
+    "/media/socialproof-2.jpg",
+    "/media/socialproof-3.jpg"
+  ],
+  "capacity": {
+    "4L": "/media/KB-4L-w.jpg",
+    "6L": "/media/MFA-5L-G1-b.jpg",
+    "10L": "/media/KB-10L-b.jpg"
+  },
+  "productGallery": [
+    "/media/KB-4L-w.jpg",
+    "/media/KB-4L-b.jpg",
+    "/media/KB-10L-w.jpg",
+    "/media/MFA-5L-S-w.jpg"
+  ],
+  "collections": {
+    "starter": "/media/KB-4L-w.jpg",
+    "cleanBeauty": "/media/MFA-5L-S-w.jpg",
+    "master": "/media/KB-10L-w.jpg"
+  },
+  "story": {
+    "muse": "/media/MFA-5L-S-p.jpg",
+    "lab": "/media/MFA-5L-G1-w.jpg",
+    "founderAvatar": "/media/KB-4L-b.jpg"
+  },
+  "experts": {
+    "doctor": "/media/avatar-doctor.jpg"
+  },
+  "creatorAvatars": [
+    "/media/avatar-creator-1.jpg",
+    "/media/avatar-creator-2.jpg",
+    "/media/avatar-creator-3.jpg",
+    "/media/avatar-creator-4.jpg"
+  ],
+  "socialProofAvatars": [
+    "/media/avatar-social-1.jpg",
+    "/media/avatar-social-2.jpg",
+    "/media/avatar-social-3.jpg",
+    "/media/avatar-social-4.jpg",
+    "/media/avatar-social-5.jpg"
+  ],
+  "galleryGrid": [
+    "/media/KB-4L-w.jpg",
+    "/media/KB-4L-b.jpg",
+    "/media/KB-4L-p.jpg",
+    "/media/MFA-5L-S-w.jpg",
+    "/media/MFA-5L-G1-b.jpg",
+    "/media/KB-10L-w.jpg"
+  ]
+}

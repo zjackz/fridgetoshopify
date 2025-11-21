@@ -1,0 +1,68 @@
+{% comment %}
+  倒计时 + 信任条 Section
+  - 无后端依赖，可选截止时间
+{% endcomment %}
+
+<section style="padding:32px 0;background:#f7eee7;border-top:1px solid #f0e6de;border-bottom:1px solid #f0e6de;">
+  <div class="page-width" style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;">
+    <div style="display:flex;gap:12px;align-items:center;flex:1;min-width:240px;">
+      <span style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#a06444;color:#fff;font-weight:700;">⏱</span>
+      <div>
+        <div style="font-weight:700;color:#2f2a28;font-size:15px;">{{ section.settings.headline }}</div>
+        <div class="countdown-text" style="color:#5c5551;font-size:13px;"></div>
+      </div>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:flex-end;flex:1;min-width:280px;">
+      {% for block in section.blocks %}
+        <div style="display:flex;align-items:center;gap:6px;padding:10px 12px;border-radius:999px;background:#fff;border:1px solid #f0e6de;color:#4b4441;font-size:13px;box-shadow:0 6px 14px rgba(0,0,0,0.05);">
+          <span style="color:#a06444;">✓</span>{{ block.settings.text }}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<script>
+(() => {
+  const wrap = document.currentScript?.previousElementSibling;
+  if(!wrap) return;
+  const textEl = wrap.querySelector('.countdown-text');
+  const end = "{{ section.settings.deadline | escape }}";
+  if(!textEl || !end) { if(textEl) textEl.textContent = "{{ section.settings.subtext }}"; return; }
+  const endTime = new Date(end).getTime();
+  if(Number.isNaN(endTime)) { textEl.textContent = "{{ section.settings.subtext }}"; return; }
+  const update = () => {
+    const now = Date.now();
+    const diff = endTime - now;
+    if(diff <= 0) { textEl.textContent = "{{ section.settings.subtext }}"; return; }
+    const h = Math.floor(diff/3.6e6).toString().padStart(2,'0');
+    const m = Math.floor(diff%3.6e6/6e4).toString().padStart(2,'0');
+    const s = Math.floor(diff%6e4/1e3).toString().padStart(2,'0');
+    textEl.textContent = `剩余 ${h}:${m}:${s}`;
+  };
+  update();
+  setInterval(update, 1000);
+})();
+</script>
+
+{% schema %}
+{
+  "name": "倒计时与信任条",
+  "settings": [
+    { "type": "text", "id": "headline", "label": "标题", "default": "下单即享赠品与延保" },
+    { "type": "text", "id": "deadline", "label": "截止时间（ISO，如 2025-12-31T23:59:59Z）", "default": "" },
+    { "type": "text", "id": "subtext", "label": "无倒计时时的提示", "default": "限时优惠进行中" }
+  ],
+  "blocks": [
+    {
+      "type": "item",
+      "name": "信任点",
+      "settings": [
+        { "type": "text", "id": "text", "label": "文案", "default": "30 天无忧退换" }
+      ]
+    }
+  ],
+  "presets": [
+    { "name": "倒计时与信任条", "blocks": [{ "type": "item" }, { "type": "item" }] }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,172 @@
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Browse our latest products",
+            "heading_size": "h0"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop all",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "button"
+      ],
+      "settings": {
+        "image_overlay_opacity": 40,
+        "image_height": "large",
+        "desktop_content_position": "bottom-center",
+        "show_text_box": false,
+        "image_behavior": "none",
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "hero_video": {
+      "type": "hero-video-custom",
+      "settings": {
+        "badge": "The #1 viral beauty fridge",
+        "heading": "Beauty, Kept Fresh.",
+        "subheading": "Extend your skincare's potency by keeping it chilled. Premium finish, whisper quiet, ready for your vanity.",
+        "cta_label": "Shop The Edit",
+        "cta_link": "shopify://collections/all",
+        "secondary_label": "Learn more",
+        "secondary_link": "/pages/about",
+        "video_url": "",
+        "image": "",
+        "trust_points": "2年质保,30天无忧退换,快速配送"
+      }
+    },
+    "before_after": {
+      "type": "before-after-custom",
+      "blocks": {
+        "point-1": {
+          "type": "bullet",
+          "settings": {
+            "title": "维C保鲜",
+            "text": "冷藏后透明度保持，功效更稳"
+          }
+        },
+        "point-2": {
+          "type": "bullet",
+          "settings": {
+            "title": "质地不分层",
+            "text": "长时间保持膏体细腻"
+          }
+        }
+      },
+      "block_order": [
+        "point-1",
+        "point-2"
+      ],
+      "settings": {
+        "eyebrow": "Before vs After",
+        "heading": "30 天前后对比",
+        "subheading": "热湿环境让活性流失，冷藏后保持稳定。",
+        "before_image": "",
+        "after_image": ""
+      }
+    },
+    "capacity": {
+      "type": "capacity-highlight-custom",
+      "blocks": {
+        "cap-4": {
+          "type": "capacity",
+          "settings": {
+            "badge": "4L 入门",
+            "title": "Ritual 4L",
+            "subtitle": "适合桌面/寝室",
+            "image": "",
+            "bullets": "4片面膜,2瓶精华,1个面霜"
+          }
+        },
+        "cap-6": {
+          "type": "capacity",
+          "settings": {
+            "badge": "6L 热销",
+            "title": "Pro 6L",
+            "subtitle": "附 LED 镜面",
+            "image": "",
+            "bullets": "6片面膜,3瓶精华,2瓶爽肤水"
+          }
+        },
+        "cap-10": {
+          "type": "capacity",
+          "settings": {
+            "badge": "10L 大容量",
+            "title": "Master 10L",
+            "subtitle": "家庭/专业收纳",
+            "image": "",
+            "bullets": "多套护肤与面膜,小工具收纳"
+          }
+        }
+      },
+      "block_order": [
+        "cap-4",
+        "cap-6",
+        "cap-10"
+      ],
+      "settings": {
+        "eyebrow": "What fits inside?",
+        "heading": "容量一目了然",
+        "subheading": "选择前先看能装多少，减少退货风险。"
+      }
+    },
+    "countdown_trust": {
+      "type": "countdown-trust-custom",
+      "blocks": {
+        "trust-1": {
+          "type": "item",
+          "settings": {
+            "text": "30 天无忧退换"
+          }
+        },
+        "trust-2": {
+          "type": "item",
+          "settings": {
+            "text": "2 年质保"
+          }
+        },
+        "trust-3": {
+          "type": "item",
+          "settings": {
+            "text": "快速配送"
+          }
+        }
+      },
+      "block_order": [
+        "trust-1",
+        "trust-2",
+        "trust-3"
+      ],
+      "settings": {
+        "headline": "限时礼包，售罄即止",
+        "deadline": "",
+        "subtext": "限时优惠进行中"
+      }
+    }
+  },
+  "order": [
+    "hero_video",
+    "before_after",
+    "capacity",
+    "countdown_trust"
+  ]
+}
